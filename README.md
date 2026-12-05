@@ -60,7 +60,7 @@ Una pequeña tradición convertida en una experiencia digital.
 
 Accede directamente desde tu navegador:
 
-**[🎁 Comenzar el ritual](https://ritualamigoinvisible.netlify.app/)**
+**[🎁 Comenzar el ritual](https://ritualamigoinvisible.netlify.app/](https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html)**
 
 No necesitas instalar ninguna aplicación ni crear una cuenta.
 
@@ -181,7 +181,7 @@ A small tradition transformed into a digital experience.
 
 Access the application directly from your browser:
 
-**[🎁 Begin the ritual](https://ritualamigoinvisible.netlify.app/)**
+**[🎁 Begin the ritual](https://ritualamigoinvisible.netlify.app/](https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html)**
 
 No installation or account creation required.
 
