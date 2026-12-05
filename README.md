@@ -21,7 +21,7 @@
 [![Launch App](https://img.shields.io/badge/🎁_Launch_App-Ritual_Amigo_Invisible-8B0000?style=for-the-badge)](https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html)
 
 <div align="center">
-  <a href="https://ritualamigoinvisible.netlify.app/">
+  <a href="https://ritualamigoinvisible.netlify.app/](https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html">
     <img
       src="./docs/images/ritual-amigo-invisible.png"
       alt="Ritual Amigo Invisible - Application preview"
@@ -150,7 +150,7 @@ Las redistribuciones deberán conservar los avisos de autoría y atribución cor
 
 **Proyecto original:** Ritual Amigo Invisible  
 **Autor original:** Jordi Saludes Cano  
-**Web oficial:** https://ritualamigoinvisible.netlify.app/  
+**Web oficial:** https://ritualamigoinvisible.netlify.app/](https://ritualamigoinvisible.netlify.app/](https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html  
 **GitHub del autor:** https://github.com/jsaludes
 
 Copyright © 2026 Jordi Saludes Cano.
