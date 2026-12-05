@@ -21,7 +21,7 @@
 [![Launch App](https://img.shields.io/badge/🎁_Launch_App-Ritual_Amigo_Invisible-8B0000?style=for-the-badge)](https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html)
 
 <div align="center">
-  <a href="https://ritualamigoinvisible.netlify.app/](https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html">
+  <a href="https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html">
     <img
       src="./docs/images/ritual-amigo-invisible.png"
       alt="Ritual Amigo Invisible - Application preview"
