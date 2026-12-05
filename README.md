@@ -18,7 +18,7 @@
 
 **[🇪🇸 Español](#espanol) · [🇬🇧 English](#english)**
 
-[![Launch App](https://img.shields.io/badge/🎁_Launch_App-Ritual_Amigo_Invisible-8B0000?style=for-the-badge)](https://ritualamigoinvisible.netlify.app/)
+[![Launch App](https://img.shields.io/badge/🎁_Launch_App-Ritual_Amigo_Invisible-8B0000?style=for-the-badge)](https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html/)
 
 <div align="center">
   <a href="https://ritualamigoinvisible.netlify.app/">
