@@ -12,6 +12,9 @@
 ![Ads](https://img.shields.io/badge/Ads-None-2ea44f?style=flat-square)
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Web-purple?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **[🇪🇸 Español](#espanol) · [🇬🇧 English](#english)**
 
