@@ -91,6 +91,27 @@ Si tienes alguna idea para mejorar la experiencia, puedes abrir una issue en est
 
 Si el proyecto te resulta útil, puedes apoyarlo dejando una ⭐ en GitHub y compartiéndolo con otras personas.
 
+
+## 📜 Licencia
+
+Este proyecto se distribuye bajo la licencia **Apache License 2.0**.
+
+Se permite utilizar, copiar, modificar y distribuir este software,
+tanto con fines personales como comerciales, siempre que se
+respeten las condiciones de la licencia y se conserven los
+avisos de autoría y atribución correspondientes.
+
+**Proyecto original:** Ritual Amigo Invisible  
+**Autor original:** Jordi Saludes Cano  
+**Web oficial:** https://ritualamigoinvisible.netlify.app/  
+**GitHub del autor:** https://github.com/jsaludes
+
+Copyright © 2026 Jordi Saludes Cano.
+
+Para más información, consulta los archivos [LICENSE](LICENSE)
+y [NOTICE](NOTICE) incluidos en este repositorio.
+
+
 ## 👨‍💻 Autor
 
 Desarrollado por **Jordi Saludes Cano**.
