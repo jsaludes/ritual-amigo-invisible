@@ -17,6 +17,22 @@
 
 [![Launch App](https://img.shields.io/badge/🎁_Launch_App-Ritual_Amigo_Invisible-8B0000?style=for-the-badge)](https://ritualamigoinvisible.netlify.app/)
 
+<div align="center">
+  <a href="https://ritualamigoinvisible.netlify.app/">
+    <img
+      src="./docs/images/amigo-invisible.png"
+      alt="Ritual Amigo Invisible - Application preview"
+      width="100%"
+    />
+  </a>
+  <p>
+    <sub>
+      Una tradición reinventada a través del código.<br>
+      A tradition reimagined through code.
+    </sub>
+  </p>
+</div>
+
 </div>
 
 ---
