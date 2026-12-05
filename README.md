@@ -20,7 +20,7 @@
 <div align="center">
   <a href="https://ritualamigoinvisible.netlify.app/">
     <img
-      src="./docs/images/amigo-invisible.png"
+      src="./docs/images/ritual-amigo-invisible.png"
       alt="Ritual Amigo Invisible - Application preview"
       width="100%"
     />
