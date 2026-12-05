@@ -270,8 +270,8 @@ You are free to use, copy, modify and distribute the software for both personal 
 Redistributions must retain the applicable copyright and attribution notices in accordance with the license terms.
 
 **Original project:** Ritual Amigo Invisible  
-**Original author:** Jordi Saludes Cano  
-**Official website:** https://ritualamigoinvisible.netlify.app/  
+**Original author:** Jordi 'Uriel' Saludes Cano  
+**Official website:** https://jordisaludes.dev/porfolio/ritual-amigo-invisible/index.html 
 **Author's GitHub:** https://github.com/jsaludes
 
 Copyright © 2026 Jordi Saludes Cano.
@@ -286,7 +286,7 @@ See the [LICENSE](LICENSE) and [NOTICE](NOTICE) files for the complete terms and
 
 <div align="center">
 
-### Jordi Saludes Cano
+### Jordi 'Uriel' Saludes Cano
 
 **Full Stack Developer · Technology Enthusiast · Independent Creator**
 
@@ -318,6 +318,6 @@ Built with code, creativity and a touch of mystery.
 
 **🎁 Que comience el ritual. · Let the ritual begin.**
 
-<sub>Copyright © 2026 Jordi Saludes Cano · Apache License 2.0</sub>
+<sub>Copyright © 2026 Jordi 'Uriel' Saludes Cano · Apache License 2.0</sub>
 
 </div>
